@@ -1,0 +1,4 @@
+imageio-ffmpeg
+torch
+torchaudio
+numpy
